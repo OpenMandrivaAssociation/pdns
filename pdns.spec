@@ -2,9 +2,9 @@
 
 Summary:	Versatile Database Driven Nameserver
 Name:		pdns
-Version:	5.1.5
+Version:	5.1.7
 #define beta beta1
-Release:	4
+Release:	1
 License:	GPLv2+
 Group:		System/Servers
 Url:		https://www.powerdns.com/

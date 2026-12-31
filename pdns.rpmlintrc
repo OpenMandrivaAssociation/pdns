@@ -1,3 +1,4 @@
+setBadness("unused-rpmlintrc-filter", 0)
 # The file perms are OK for security
 addFilter("E: non-readable")
 
